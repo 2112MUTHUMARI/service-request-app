@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Request System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Service Request System</h1>
+
+    <div class="form-card">
+      <h2>Submit a Request</h2>
+      <form id="requestForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="text" id="service_type" placeholder="Service Type" required />
+        <textarea id="description" placeholder="Description"></textarea>
+        <button type="submit" class="submit-btn">Submit Request</button>
+      </form>
+    </div>
+
+    <div class="table-card">
+      <h2>All Requests</h2>
+      <table id="requestsTable">
+        <thead>
+          <tr>
+            <th>ID</th><th>Name</th><th>Email</th><th>Service</th><th>Status</th><th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
